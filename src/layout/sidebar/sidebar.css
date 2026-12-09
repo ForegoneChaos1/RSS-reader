@@ -1,0 +1,10 @@
+.sidebar{
+    width: 280px;
+    border: 1px solid #e1e4e8;
+    background-color: #f1f3f5;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    top: 60px;
+    padding: 10px 25px;
+}
