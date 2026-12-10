@@ -123,7 +123,7 @@ const Sidebar = () => {
                     <div className="flex items-center justify-between text-sm px-1.5 py-1 rounded    ">
                         <div className="flex items-center gap-2.5">
                             <span className="w-2 h-2 rounded-full bg-amber-500"></span>
-                            <span className="font-medium text-[#24292f]">Backend &amp; DevOps</span>
+                            <span className="font-medium text-[#24292f]">Backend & DevOps</span>
                         </div>
                         <span className="text-xs text-[#8b949e]">8</span>
                     </div>
