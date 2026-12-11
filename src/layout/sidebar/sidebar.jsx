@@ -1,5 +1,6 @@
 import { BookmarkSimpleIcon, CheckCircleIcon, FoldersIcon } from "@phosphor-icons/react"
 import "./sidebar.css"
+import Tags from "../../tags"
 
 const Sidebar = () => {
     return (
@@ -36,7 +37,7 @@ const Sidebar = () => {
                         <div className="flex flex-col gap-1 pl-3">
                             <div className="flex items-center justify-between text-[#57606a] text-sm px-1.5 py-1 rounded    ">
                                 <div className="flex items-center gap-2.5">
-                                    <span className="w-4 h-4  rounded-sm bg-orange-600 text-white text-[10px] font-bold flex items-center justify-center">C</span>
+                                    <Tags letter={"C"} />
                                     <span>CSS-Tricks</span>
                                 </div>
                                 <span className="text-xs text-[#8b949e]">3</span>
@@ -44,7 +45,7 @@ const Sidebar = () => {
 
                             <div className="flex items-center justify-between text-[#57606a] text-sm px-1.5 py-1 rounded    ">
                                 <div className="flex items-center gap-2.5">
-                                    <span className="w-4 h-4  rounded-sm bg-red-600 text-white text-[10px] font-bold flex items-center justify-center">S</span>
+                                    <Tags letter={"S"} />
                                     <span>Smashing Mag</span>
                                 </div>
                                 <span className="text-xs text-[#8b949e]">4</span>
@@ -52,7 +53,7 @@ const Sidebar = () => {
 
                             <div className="flex items-center justify-between text-[#57606a] text-sm px-1.5 py-1 rounded    ">
                                 <div className="flex items-center gap-2.5">
-                                    <span className="w-4 h-4  rounded-sm bg-indigo-600 text-white text-[10px] font-bold flex items-center justify-center">J</span>
+                                    <Tags letter={"J"} />
                                     <span>Josh Comeau</span>
                                 </div>
                                 <span className="text-xs text-[#8b949e]">2</span>
@@ -60,7 +61,7 @@ const Sidebar = () => {
 
                             <div className="flex items-center justify-between text-[#57606a] text-sm px-1.5 py-1 rounded    ">
                                 <div className="flex items-center gap-2.5">
-                                    <span className="w-4 h-4  rounded-sm bg-blue-600 text-white text-[10px] font-bold flex items-center justify-center">K</span>
+                                    <Tags letter={"K"} />
                                     <span>Kent C. Dodds</span>
                                 </div>
                                 <span className="text-xs text-[#8b949e]">2</span>
@@ -68,7 +69,7 @@ const Sidebar = () => {
 
                             <div className="flex items-center justify-between text-[#57606a] text-sm px-1.5 py-1 rounded    ">
                                 <div className="flex items-center gap-2.5">
-                                    <span className="w-4 h-4  rounded-sm bg-sky-600 text-white text-[10px] font-bold flex items-center justify-center">W</span>
+                                    <Tags letter={"W"} />
                                     <span>web.dev</span>
                                 </div>
                                 <span className="text-xs text-[#8b949e]">3</span>
@@ -88,7 +89,7 @@ const Sidebar = () => {
                         <div className="flex flex-col gap-1 pl-3">
                             <div className="flex items-center justify-between text-[#57606a] text-sm px-1.5 py-1 rounded    ">
                                 <div className="flex items-center gap-2.5">
-                                    <span className="w-4 h-4  rounded-sm bg-purple-500 text-white text-[10px] font-bold flex items-center justify-center">S</span>
+                                    <Tags letter={"S"} />
                                     <span>Sidebar.io</span>
                                 </div>
                                 <span className="text-xs text-[#8b949e]">5</span>
@@ -96,7 +97,7 @@ const Sidebar = () => {
 
                             <div className="flex items-center justify-between text-[#57606a] text-sm px-1.5 py-1 rounded    ">
                                 <div className="flex items-center gap-2.5">
-                                    <span className="w-4 h-4  rounded-sm bg-emerald-600 text-white text-[10px] font-bold flex items-center justify-center">N</span>
+                                    <Tags letter={"N"} />
                                     <span>NN Group</span>
                                 </div>
                                 <span className="text-xs text-[#8b949e]">2</span>
@@ -104,7 +105,7 @@ const Sidebar = () => {
 
                             <div className="flex items-center justify-between text-[#57606a] text-sm px-1.5 py-1 rounded    ">
                                 <div className="flex items-center gap-2.5">
-                                    <span className="w-4 h-4  rounded-sm bg-zinc-900 text-white text-[10px] font-bold flex items-center justify-center">F</span>
+                                    <Tags letter={"F"} />
                                     <span>Figma Blog</span>
                                 </div>
                                 <span className="text-xs text-[#8b949e]">2</span>
@@ -112,7 +113,7 @@ const Sidebar = () => {
 
                             <div className="flex items-center justify-between text-[#57606a] text-sm px-1.5 py-1 rounded    ">
                                 <div className="flex items-center gap-2.5">
-                                    <span className="w-4 h-4  rounded-sm bg-blue-600 text-white text-[10px] font-bold flex items-center justify-center">U</span>
+                                    <Tags letter={"U"} />
                                     <span>UX Collective</span>
                                 </div>
                                 <span className="text-xs text-[#8b949e]">2</span>
