@@ -11,7 +11,7 @@ const MailCard = ({name, title, desc, tag}) => {
 
                 <div className="flex flex-col gap-1">
                     <div className="flex items-center gap-1.5 text-xs text-gray-500">
-                        <Tags letter={"S"} /> 
+                        <Tags letter={name.charAt(0)} /> 
                         <span className="font-medium text-gray-600">{name}</span>
                         <span>·</span>
                         <span>3h ago</span>
